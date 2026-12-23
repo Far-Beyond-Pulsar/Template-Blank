@@ -27,7 +27,7 @@ impl Actor for Spinner {
             world.insert(
                 entity,
                 StaticMeshComponent {
-                    mesh_asset: MeshAssetPath::new("meshes/primitives/SM_Cube.fbx"),
+                    mesh_asset: MeshAssetPath::new("assets/meshes/primitives/SM_Cube.fbx"),
                     ..Default::default()
                 },
             );
