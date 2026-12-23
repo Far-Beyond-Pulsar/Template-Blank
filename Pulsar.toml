@@ -1,0 +1,9 @@
+[project]
+# The name of the game and of its executable. Without it, the name of this folder.
+# name = "My Game"
+version = "0.1.0"
+# The engine version the Hub opens this project with. Without it, the newest one installed.
+# engine_version = ""
+
+# Plugins turned on or off by id, for example "pulsar.voxel" = false.
+[plugins]
