@@ -26,8 +26,6 @@ pub fn setup(game: &mut TickLoop) -> Result<(), String> {
     // ── Gameplay script crates (scripts/) ──────────────────────────────
 // Each crate registers its actors through TickLoop::register_actor,
 // which stamps entity identities PIE hot reload re-binds to (#653).
-    // User gameplay crate `scripts/test_scripts`:
-    test_scripts::register_scripts(game)?;
 
     // ── Script classes (engine script VM) ─────────────────────────────────────
     //
